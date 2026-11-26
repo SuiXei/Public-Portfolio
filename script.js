@@ -60,12 +60,14 @@ const SECRET = {
   id: "intercept",
   label: "07. UVB-76 [4625]",
   text:
-`SIGNAL INTERCEPT // UVB-76
+`SIGNAL INTERCEPT // UVB-76 (56.07°N, 37.07°E)
 Frequency: 4625 kHz (USB)
+Live radio transmission from Povarovo, Russia, 8,290~ km away.
 
 Decoded Transmission:
 ".. / .-.. --- ...- . / -.-- --- ..-"
-Translation: "I LOVE YOU."`
+Translation: "I LOVE YOU."
+This was said here once, or so id like to think`
 };
 
 /* menu */
