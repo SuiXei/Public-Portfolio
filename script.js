@@ -4,9 +4,9 @@ const PORTFOLIO = [
 `Castro, Chadwick Alcander C.
 Computer Science Student | Game & Software Developer
 
-I am a BSCS student who likes making games, writing scripts, and not solving problems. I am still figuring a lot of things out, but I enjoy the challenge of building projects from scratch and working with a other people to bring ideas to life.
+I am a BSCS student who likes making games, writing scripts, and not solving problems. I am still figuring a lot of things out, but I enjoy the challenge of building projects from scratch and working with other people to bring ideas to life.
 
-// Note: This archive is not the whole "me" for im incomplete per se. more logs, builds and updates will be added in the future so stay tuned. Also, go play Z.A.T.O it's this porfolio's whole theme and inspiration Thank you. Love the world and Everything in it <3` },
+// Note: This archive is not the whole "me" for I'm incomplete, per se. So! logs, builds and updates will be added in the future so stay tuned. Also, go play Z.A.T.O it's this portfolio's whole theme and inspiration. Thank you. Love the world and Everything in it <3` },
 
 
   { id: "projects", label: "02. PROJECTS", text:
@@ -52,7 +52,7 @@ Creative & Workflow : Aseprite, Canva, Git/GitHub, Figma, FL Studio` },
 `Email    : pickm9904@gmail.com
 Steam    : Xo_nN
 Location : Quezon City, Philippines
-Status   : NOT Open to game dev and coding projects, Next year probably, Im tired--Very...` }
+Status   : NOT Open to game dev and coding projects, Next year probably, I'm tired--Very...` }
 ];
 
 const SECRET = {
@@ -190,8 +190,7 @@ morseBox.addEventListener("click", function () {
 });
 
 /* "secrets" */
-function toggleRadioStream(shouldPlay) {
-  isRadioPlaying = shouldPlay;
+function sendRadioCommand(shouldPlay) {
   if (!radioIframe || !radioIframe.contentWindow) return;
 
   const command = shouldPlay ? "playVideo" : "pauseVideo";
@@ -203,6 +202,11 @@ function toggleRadioStream(shouldPlay) {
     JSON.stringify({ event: "command", func: "setVolume", args: [volumeLevel * 20] }),
     "*"
   );
+}
+
+function toggleRadioStream(shouldPlay) {
+  isRadioPlaying = shouldPlay;
+  sendRadioCommand(shouldPlay);
 }
 
 const FREQUENCIES = ["4625 kHz", "1986 kHz // VORKUTA-5", "4625 kHz // UVB-76 LIVE"];
@@ -222,7 +226,8 @@ frequencyLabel.addEventListener("click", function () {
 
   if (currentFreqIndex === 2) {
     bgMusic.pause();
-    if (audioOn) toggleRadioStream(true);
+    isRadioPlaying = true;
+    if (audioOn) sendRadioCommand(true);
     if (!secretUnlocked) {
       secretUnlocked = true;
       PORTFOLIO.push(SECRET);
@@ -492,12 +497,13 @@ function toggleAudio() {
     }
   } else {
     bgMusic.pause();
-    toggleRadioStream(false);
+    sendRadioCommand(false);
   }
 }
 
 // unlock audio on first click for dramatic effect frfr
-document.addEventListener("pointerdown", function () {
+document.addEventListener("pointerdown", function (event) {
+  if (event.target.closest("#btn-audio")) return;
   if (!audioUnlocked) unlockAudio();
 }, { once: true });
 
