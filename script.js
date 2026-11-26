@@ -6,7 +6,7 @@ Computer Science Student | Game & Software Developer
 
 I am a BSCS student who likes making games, writing scripts, and not solving problems. I am still figuring a lot of things out, but I enjoy the challenge of building projects from scratch and working with a other people to bring ideas to life.
 
-// Note: This archive is not the whole "me" for im incomplete. more logs, builds and updates will be added in the future so stay tuned. Also, go play Z.A.T.O it's this porfolio's whole theme and inspiration Thank you. Love the world and Everything in it <3` },
+// Note: This archive is not the whole "me" for im incomplete per se. more logs, builds and updates will be added in the future so stay tuned. Also, go play Z.A.T.O it's this porfolio's whole theme and inspiration Thank you. Love the world and Everything in it <3` },
 
 
   { id: "projects", label: "02. PROJECTS", text:
