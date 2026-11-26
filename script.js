@@ -50,6 +50,7 @@ Creative & Workflow : Aseprite, Canva, Git/GitHub, Figma, FL Studio` },
 
   { id: "contact", label: "06. CONTACT", text:
 `Email    : pickm9904@gmail.com
+Discord  : sxion__
 Steam    : Xo_nN
 Location : Quezon City, Philippines
 Status   : NOT Open to game dev and coding projects, Next year probably, I'm tired--Very...` }
