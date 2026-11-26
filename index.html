@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Z.A.T.O. // Chadwick Castro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="split">
+
+    <!-- LEFT -->
+    <section class="left">
+      <header class="title-block">
+        <h1>CHADWICK ALCANDER C. CASTRO</h1>
+        <div class="telemetry-row">
+          <p class="telemetry">
+            Z.A.T.O. // SECTOR: QUEZON CITY // <span id="freq-toggle" class="freq">4625 kHz</span>
+          </p>
+          <div id="morse-box" class="morse-box">
+            <span class="morse-lamp"></span>
+            <span id="morse-text">.. / .-.. --- ...- . / -.-- --- ..-</span>
+          </div>
+        </div>
+        <hr>
+      </header>
+
+      <nav aria-label="Main menu">
+        <ul id="menu" class="menu"></ul>
+      </nav>
+      <hr>
+
+      <article id="stage" class="stage" aria-live="polite"></article>
+
+      <footer class="controls">
+        <hr>
+        <button id="btn-replay" type="button">[REPLAY]</button>
+        <button id="btn-snow" type="button">[SNOW]</button>
+        <button id="btn-audio" type="button">[AUDIO: OFF]</button>
+        <span class="vol-wrap">
+          <button id="btn-vol-down" type="button">[-]</button>
+          <span id="vol-bar">VOL [███░░]</span>
+          <button id="btn-vol-up" type="button">[+]</button>
+        </span>
+      </footer>
+    </section>
+
+    <!-- RIGHT -->
+    <section class="right" id="broadcast" aria-hidden="true">
+      <pre id="ascii"></pre>
+    </section>
+  </main>
+
+  <!-- media -->
+  <video id="vid-intro" class="hidden-video" src="intro.mp4" muted playsinline autoplay loop preload="auto"></video>
+  <audio id="bgm-audio" src="bgm.mp3" loop preload="auto"></audio>
+  <audio id="sfx-click" src="click.mp3" preload="auto"></audio>
+  <!-- uvb-76 stream -->
+  <iframe
+    id="uvb-radio"
+    class="hidden-video"
+    src="https://www.youtube.com/embed/ZAOVHbXdDoU?enablejsapi=1&controls=0&loop=1&playlist=ZAOVHbXdDoU"
+    title="UVB-76"
+    allow="autoplay">
+  </iframe>
+
+  <script src="script.js"></script>
+</body>
+</html>
